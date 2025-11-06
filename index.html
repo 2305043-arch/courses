@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Course Feedback</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="feedback-container">
+        <h1>Course Feedback Form</h1>
+        <form action="#" method="POST">
+            <div class="form-group">
+                <label for="course-name">Course Name:</label>
+                <input type="text" id="course-name" name="course-name" required>
+            </div>
+
+            <div class="form-group">
+                <label for="instructor">Instructor Name:</label>
+                <input type="text" id="instructor" name="instructor" required>
+            </div>
+
+            <div class="form-group">
+                <label for="rating">Overall Course Rating:</label>
+                <select id="rating" name="rating" required>
+                    <option value="">Select a rating</option>
+                    <option value="5">Excellent</option>
+                    <option value="4">Good</option>
+                    <option value="3">Average</option>
+                    <option value="2">Fair</option>
+                    <option value="1">Poor</option>
+                </select>
+            </div>
+
+            <div class="form-group">
+                <label for="feedback">Your Feedback:</label>
+                <textarea id="feedback" name="feedback" rows="5" required></textarea>
+            </div>
+
+            <button type="submit">Submit Feedback</button>
+        </form>
+    </div>
+</body>
+</html>
